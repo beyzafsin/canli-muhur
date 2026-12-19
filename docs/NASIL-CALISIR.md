@@ -11,7 +11,7 @@ Canlı Mühür, bir videonun önceden hazırlanmadığını, Monad Testnet'in be
 ## Sponsor uç noktası (`api/seal.ts`)
 
 - `POST /api/seal` isteği `{ videoHash, startBlock }` gövdesini alır, işlemi sunucu tarafındaki tek sponsor cüzdanla Monad Testnet'e (chain ID 10143) gönderir ve `{ txHash, endBlock, ms }` döner.
-- Özel anahtar yalnız sunucu ortam değişkeninde (`SPONSOR_PRIVATE_KEY`) tutulur; bu nedenle kontrat kaydındaki `sealer` alanı tüm mühürlerde sponsor relayer adresidir.
+- Özel anahtar yalnız sunucu ortam değişkeninde (`SPONSOR_PRIVATE_KEY`) tutulur; bu nedenle kontrat kaydındaki `sealer` alanı tüm mühürlerde sponsor relayer adresidir (`0xb38ea9Cec201f009D200954E5e2fe6CC012dDD66`).
 
 ## Web arayüzü (`web/`)
 
